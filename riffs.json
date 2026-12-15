@@ -4,24 +4,66 @@
   "footer": "Parodies and fan projects, not affiliated with the SolidCraft project.",
   "topic": "solidcraft-riff",
   "sections": [
-    {"name": "The apps", "repos": [
-      {"repo": "solidcraft98", "web_label": "Website"},
-      {"repo": "solidcraft2000"},
-      {"repo": "solidcraft-xp"},
-      {"repo": "solidcraft64"},
-      {"repo": "solidcraft3000", "web_label": "Open in your browser"},
-      {"repo": "solidcat", "web_label": "Open in your browser"}
-    ]},
-    {"name": "Add-ons for SolidCraft", "repos": [
-      {"repo": "sc-cat", "web_label": "Website"},
-      {"repo": "sc-digital-rain"},
-      {"repo": "sc-cat-tree"},
-      {"repo": "sc-dreidel"},
-      {"repo": "sc-view-cube"}
-    ]}
+    {
+      "name": "The apps",
+      "repos": [
+        {
+          "repo": "solidcraft98",
+          "web_label": "Website"
+        },
+        {
+          "repo": "solidcraft2000"
+        },
+        {
+          "repo": "solidcraft-xp"
+        },
+        {
+          "repo": "solidcraft64"
+        },
+        {
+          "repo": "solidcraft3000",
+          "web_label": "Open in your browser",
+          "image": "https://raw.githubusercontent.com/raykholo/solidcraft3000/main/site/og.png",
+          "image_alt": "SolidCraft 3000"
+        },
+        {
+          "repo": "solidcat",
+          "web_label": "Open in your browser"
+        }
+      ]
+    },
+    {
+      "name": "Add-ons for SolidCraft",
+      "repos": [
+        {
+          "repo": "sc-cat",
+          "web_label": "Website"
+        },
+        {
+          "repo": "sc-digital-rain",
+          "image": "https://raw.githubusercontent.com/raykholo/sc-digital-rain/main/screenshots/rain-on.png",
+          "image_alt": "SolidCraft with the Digital Rain theme on"
+        },
+        {
+          "repo": "sc-cat-tree"
+        },
+        {
+          "repo": "sc-dreidel"
+        },
+        {
+          "repo": "sc-view-cube"
+        }
+      ]
+    }
   ],
   "links": [
-    {"label": "All SolidCraft plugins", "url": "https://tharje.github.io/solidcraft-plugins/"},
-    {"label": "SolidCraft itself", "url": "https://solidcraft.io"}
+    {
+      "label": "All SolidCraft plugins",
+      "url": "https://tharje.github.io/solidcraft-plugins/"
+    },
+    {
+      "label": "SolidCraft itself",
+      "url": "https://solidcraft.io"
+    }
   ]
 }
