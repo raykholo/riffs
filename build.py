@@ -110,6 +110,12 @@ def main():
     os.makedirs(os.path.join(here, "_site"), exist_ok=True)
     with open(os.path.join(here, "_site", "index.html"), "w", encoding="utf-8") as f:
         f.write(render(cfg, sections, built))
+    cards = [c for s in sections for c in s["cards"]]
+    try:
+        import card as social
+        social.make(cards, cfg["title"], f"{len(cards)} parodies and add-ons", os.path.join(here, "_site", "og.png"))
+    except Exception as err:   # the page still publishes without its card
+        print(f"social card not made: {err}", file=sys.stderr)
     print(f"built {sum(len(s['cards']) for s in sections)} cards")
 
 
