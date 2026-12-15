@@ -51,12 +51,13 @@ def card(entry):
     pages = get(f"/repos/{OWNER}/{repo}/pages")
     img, alt = (entry.get("image"), entry.get("image_alt")) if entry.get("image") else readme_image(repo, meta["default_branch"])
     name = entry.get("name") or pretty(repo)
-    web = (pages or {}).get("html_url") or (meta.get("homepage") if (meta.get("homepage") or "").startswith("http") else None)
+    web = entry.get("web") or (pages or {}).get("html_url") or (meta.get("homepage") if (meta.get("homepage") or "").startswith("http") else None)
     return {
         "repo": repo, "name": name, "desc": entry.get("tagline") or meta.get("description") or "",
         "source": meta["html_url"], "web": web, "web_label": entry.get("web_label") or "Website",
         "release": rel and {"tag": rel["tag_name"], "date": rel["published_at"][:10], "url": rel["html_url"]},
         "changed": meta["pushed_at"][:10], "img": img, "alt": alt or name,
+        "install": entry.get("install") or [], "after": entry.get("after") or "",
     }
 
 
@@ -88,7 +89,10 @@ def render(cfg, sections, built):
             btns.append(f'<a class="btn" href="{e(c["source"])}">Source</a>')
             when = (f'Latest release {e(c["release"]["tag"])}, {e(c["release"]["date"])}' if c["release"] else "") + \
                    (" · " if c["release"] else "") + f'last change {e(c["changed"])}'
-            out.append(f'<article>{pic}<div class="body"><h3>{e(c["name"])}</h3><p>{e(c["desc"])}</p>'
+            inst = "".join(f'<div class="inst"><span>{e(i["label"])}</span><code>{e(i["cmd"])}</code>'
+                           f'<button type="button" class="copy" aria-label="Copy the {e(i["label"])} command">Copy</button></div>'
+                           for i in c["install"]) + (f'<p class="after">{e(c["after"])}</p>' if c["after"] else "")
+            out.append(f'<article>{pic}<div class="body"><h3>{e(c["name"])}</h3><p>{e(c["desc"])}</p>{inst}'
                        f'<p class="when">{when}</p><div class="btns">{"".join(btns)}</div></div></article>')
         out.append("</div></section>")
     links = " · ".join(f'<a href="{e(l["url"])}">{e(l["label"])}</a>' for l in cfg.get("links", []))

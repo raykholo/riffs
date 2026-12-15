@@ -39,6 +39,11 @@ h3{margin:0;font-size:1.15rem}
 .btn{display:inline-block;padding:7px 12px;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
 .btn:hover{border-color:var(--accent)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.inst{display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.inst span{font-size:.8rem;color:var(--muted);font-weight:600}
+.inst code{display:block;background:var(--pic);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;white-space:pre}
+.inst .copy{align-self:flex-start;font:600 .8rem system-ui,sans-serif;padding:3px 10px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.after{font-size:.9rem}
 footer{color:var(--muted);font-size:.9rem;padding-top:40px;padding-bottom:40px}
 footer a{color:inherit}
 </style>
@@ -49,5 +54,11 @@ footer a{color:inherit}
 {{SECTIONS}}
 </main>
 <footer><p>{{LINKS}}</p><p>{{FOOTER}} Updated {{BUILT}}.</p></footer>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+  var t=b.previousElementSibling.textContent;
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1500)},function(){});
+});});
+</script>
 </body>
 </html>

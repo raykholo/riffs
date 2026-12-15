@@ -12,6 +12,26 @@
           "web_label": "Website"
         },
         {
+          "repo": "solidcraft98",
+          "name": "SolidCraft 98 in your terminal",
+          "tagline": "The Embedded Edition: sketch, extrude, revolve, drill, and export STL in a terminal, on Linux (down to the first Raspberry Pi), macOS, and Windows. No administrator rights needed.",
+          "image": "https://raw.githubusercontent.com/raykholo/solidcraft98/main/rust/docs/terminal-app.png",
+          "image_alt": "SolidCraft 98 running in a terminal",
+          "web": "https://github.com/raykholo/solidcraft98/tree/main/rust",
+          "web_label": "How it works",
+          "install": [
+            {
+              "label": "Linux and macOS",
+              "cmd": "curl -fsSL https://raykholo.github.io/solidcraft98/install.sh | sh"
+            },
+            {
+              "label": "Windows, in PowerShell",
+              "cmd": "irm https://raykholo.github.io/solidcraft98/install.ps1 | iex"
+            }
+          ],
+          "after": "Then type sc98."
+        },
+        {
           "repo": "solidcraft2000"
         },
         {
