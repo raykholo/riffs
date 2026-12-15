@@ -1,6 +1,6 @@
 # SolidCraft riffs
 
-One page for every SolidCraft parody and add-on: https://raykholo.github.io/
+One page for every SolidCraft parody and add-on: https://raykholo.github.io/riffs/
 
 The page rebuilds every hour from each project's GitHub repo: its description, latest release, website, and the first picture in its README.
 
