@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{INTRO}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{INTRO}}">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1c1c1e;--muted:#5d5d63;--line:#e2e0da;--accent:#1f5fd6;--accent-ink:#fff;--pic:#ecebe6}
+@media (prefers-color-scheme:dark){:root{--bg:#141416;--card:#1e1e21;--ink:#ececef;--muted:#a3a3ab;--line:#2e2e33;--accent:#6b9bff;--accent-ink:#0d1117;--pic:#26262a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:1120px;margin:0 auto;padding:0 16px}
+header{padding-top:48px;padding-bottom:8px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+.intro{color:var(--muted);max-width:60ch;margin:0;font-size:1.1rem}
+h2{font-size:1.25rem;margin:40px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pic{display:block;aspect-ratio:16/10;background:var(--pic)}
+.pic img{width:100%;height:100%;object-fit:contain;display:block}
+.pic.none{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.4rem;color:var(--muted);text-decoration:none}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+h3{margin:0;font-size:1.15rem}
+.body p{margin:0}
+.when{color:var(--muted);font-size:.85rem;margin-top:auto!important}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.btn{display:inline-block;padding:7px 12px;border-radius:8px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+footer{color:var(--muted);font-size:.9rem;padding-top:40px;padding-bottom:40px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header><h1>{{TITLE}}</h1><p class="intro">{{INTRO}}</p></header>
+<main>
+{{SECTIONS}}
+</main>
+<footer><p>{{LINKS}}</p><p>{{FOOTER}} Updated {{BUILT}}.</p></footer>
+</body>
+</html>

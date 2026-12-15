@@ -1,0 +1,27 @@
+{
+  "title": "SolidCraft riffs",
+  "intro": "Parodies and playthings built on and around SolidCraft, the open-source parametric CAD app. Every card here updates itself from its project's latest release.",
+  "footer": "Parodies and fan projects, not affiliated with the SolidCraft project.",
+  "topic": "solidcraft-riff",
+  "sections": [
+    {"name": "The apps", "repos": [
+      {"repo": "solidcraft98", "web_label": "Website"},
+      {"repo": "solidcraft2000"},
+      {"repo": "solidcraft-xp"},
+      {"repo": "solidcraft64"},
+      {"repo": "solidcraft3000", "web_label": "Open in your browser"},
+      {"repo": "solidcat", "web_label": "Open in your browser"}
+    ]},
+    {"name": "Add-ons for SolidCraft", "repos": [
+      {"repo": "sc-cat", "web_label": "Website"},
+      {"repo": "sc-digital-rain"},
+      {"repo": "sc-cat-tree"},
+      {"repo": "sc-dreidel"},
+      {"repo": "sc-view-cube"}
+    ]}
+  ],
+  "links": [
+    {"label": "All SolidCraft plugins", "url": "https://tharje.github.io/solidcraft-plugins/"},
+    {"label": "SolidCraft itself", "url": "https://solidcraft.io"}
+  ]
+}
